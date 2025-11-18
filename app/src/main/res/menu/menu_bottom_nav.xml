@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_all"
+        android:title="All Tasks"
+        android:icon="@android:drawable/ic_menu_agenda"/>
+    <item android:id="@+id/nav_calendar"
+        android:title="Calendar"
+        android:icon="@android:drawable/ic_menu_month"/>
+    <item android:id="@+id/nav_today"
+        android:title="Today"
+        android:icon="@android:drawable/ic_menu_today"/>
+    <item android:id="@+id/nav_routine"
+        android:title="Routine"
+        android:icon="@android:drawable/ic_menu_recent_history"/>
+</menu>

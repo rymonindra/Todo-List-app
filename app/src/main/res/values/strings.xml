@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Todo List</string>
+    <string name="nav_drawer_open">Open navigation</string>
+    <string name="nav_drawer_close">Close navigation</string>
+        <!-- ... any other strings you have ... -->
+
+        <string-array name="routine_categories">
+            <item>Personal Care</item>
+            <item>Work</item>
+            <item>Household Chores</item>
+            <item>Leisure</item>
+            <item>Social </item>
+            <item>Hobbies</item>
+        </string-array>
+
+
+</resources>
